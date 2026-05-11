@@ -1,0 +1,8 @@
+{
+  "dataset": "sample_customer_churn.csv",
+  "task": "binary_classification",
+  "model": "Spark ML LogisticRegression",
+  "example_accuracy": 0.82,
+  "example_auc": 0.86,
+  "notes": "Metrics are illustrative; actual values may vary depending on random split and Spark version."
+}

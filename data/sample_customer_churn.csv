@@ -1,0 +1,301 @@
+customer_id,tenure_months,monthly_charges,total_charges,contract_type,internet_service,payment_method,support_calls,auto_pay,churn
+1,15,22.5,315.0,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+2,5,22.98,86.76,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,1
+3,36,100.94,3584.49,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+4,44,30.22,1317.67,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+5,69,32.48,2283.35,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+6,6,86.13,544.09,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+7,47,36.27,1690.22,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+8,32,36.34,1150.83,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+9,8,42.9,296.41,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,1
+10,64,59.56,3853.29,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+11,55,109.78,6027.84,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+12,7,106.11,708.05,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+13,60,72.91,4421.71,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+14,44,31.16,1364.52,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+15,14,107.05,1478.54,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+16,70,115.35,8116.74,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+17,47,107.87,5103.06,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+18,9,117.8,1063.47,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+19,55,116.44,6447.09,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+20,48,63.81,3064.64,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+21,30,78.84,2315.92,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+22,10,71.42,692.05,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+23,53,39.04,2028.81,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+24,13,26.06,361.6,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+25,18,62.19,1097.27,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+26,70,103.6,7298.9,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+27,28,106.47,3021.4,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+28,59,48.52,2882.34,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+29,28,116.87,3280.28,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+30,65,111.94,7279.21,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+31,31,60.38,1915.94,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+32,67,51.64,3435.96,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+33,39,65.72,2605.98,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+34,65,46.52,3067.13,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+35,70,90.35,6335.67,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+36,14,113.89,1557.89,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+37,27,91.76,2447.88,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+38,7,29.23,196.97,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,1
+39,57,75.17,4277.46,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+40,71,34.81,2434.25,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,1
+41,32,86.69,2759.45,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+42,23,108.14,2439.7,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+43,14,58.25,769.37,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+44,30,42.29,1284.7,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+45,66,59.97,4006.13,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+46,34,23.83,819.88,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+47,25,45.47,1157.63,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+48,9,114.89,1076.09,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+49,53,52.62,2808.58,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+50,39,60.61,2397.16,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+51,28,71.12,2020.73,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+52,43,29.34,1306.82,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,1
+53,32,118.39,3799.61,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+54,32,34.76,1131.08,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+55,67,66.45,4457.89,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+56,72,79.55,5772.6,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+57,71,64.59,4551.81,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+58,67,68.46,4560.74,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+59,70,28.06,1929.28,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+60,43,74.26,3184.76,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+61,46,49.86,2282.56,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+62,35,63.58,2178.2,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+63,17,118.07,2010.6,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+64,18,106.69,1888.59,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+65,49,47.83,2388.79,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+66,7,119.99,824.93,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+67,26,103.92,2714.05,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+68,33,96.69,3157.55,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+69,14,77.87,1133.07,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+70,26,27.6,736.66,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+71,6,54.72,321.16,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+72,63,30.55,1970.73,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+73,67,116.55,7785.86,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+74,35,52.23,1802.6,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+75,49,53.64,2627.79,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+76,36,75.58,2722.54,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+77,31,89.06,2775.45,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+78,32,50.62,1628.0,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+79,59,47.09,2753.45,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,1
+80,62,47.65,2963.26,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+81,47,37.94,1734.59,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+82,17,83.79,1449.71,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+83,44,38.44,1646.5,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+84,7,35.17,277.3,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+85,54,80.63,4383.09,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+86,55,50.54,2791.8,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+87,11,35.71,360.19,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+88,30,48.81,1442.57,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+89,26,62.51,1629.72,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+90,40,79.5,3212.42,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+91,35,70.05,2451.13,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+92,4,29.13,162.71,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+93,23,67.05,1557.3,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+94,61,54.8,3326.13,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+95,37,86.26,3181.67,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+96,15,117.02,1745.72,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+97,25,71.84,1808.26,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,1
+98,17,112.77,1910.9,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+99,2,75.23,109.78,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+100,20,69.84,1418.46,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+101,71,34.46,2415.72,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+102,54,53.99,2944.23,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+103,58,73.86,4268.39,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+104,31,77.18,2365.94,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+105,20,69.53,1344.3,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+106,59,21.53,1234.69,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+107,34,53.86,1850.51,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+108,63,107.24,6709.71,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+109,56,117.83,6624.52,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+110,6,52.44,270.25,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+111,24,37.0,845.9,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+112,19,43.22,834.97,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+113,21,27.39,619.71,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+114,39,39.92,1545.35,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+115,38,22.19,876.22,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+116,37,97.57,3583.1,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+117,18,82.82,1531.1,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+118,17,29.01,472.68,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+119,35,103.05,3582.45,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+120,60,116.29,6941.48,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+121,51,21.39,1094.55,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+122,48,30.83,1453.22,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+123,29,84.77,2471.87,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+124,5,50.44,251.46,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+125,70,61.91,4357.93,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+126,36,23.27,824.77,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+127,48,74.45,3621.38,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+128,59,29.17,1692.24,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+129,17,98.7,1648.42,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+130,19,98.86,1887.94,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+131,15,86.11,1244.23,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,1
+132,34,25.24,882.33,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+133,66,79.37,5233.62,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+134,4,26.08,102.22,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+135,11,52.21,539.14,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+136,68,49.49,3365.88,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+137,30,61.38,1874.14,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+138,33,57.43,1860.45,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+139,48,101.18,4862.28,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+140,55,106.81,5896.66,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+141,28,35.47,991.38,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+142,36,77.41,2817.48,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+143,35,22.9,778.83,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,1
+144,19,76.63,1446.05,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+145,28,57.62,1608.72,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+146,20,35.74,726.58,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+147,54,47.32,2580.77,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+148,40,24.54,971.13,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+149,33,48.94,1577.02,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+150,30,70.03,2134.24,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,1
+151,10,106.21,1069.68,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+152,3,116.62,317.05,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+153,14,44.33,629.51,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+154,22,27.64,621.4,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+155,19,43.63,793.61,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+156,64,66.4,4255.97,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+157,9,66.89,615.15,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,1
+158,58,23.76,1364.95,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+159,71,115.42,8218.71,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+160,65,35.09,2237.04,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+161,23,23.91,570.69,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+162,37,58.74,2200.83,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+163,72,87.84,6302.89,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,1
+164,19,111.67,2102.75,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+165,49,84.35,4116.0,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+166,55,70.85,3848.57,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+167,18,35.49,618.4,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+168,17,79.72,1320.67,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,1
+169,47,87.64,4092.83,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+170,40,116.56,4690.84,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+171,49,70.29,3436.08,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,1
+172,62,107.41,6664.87,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+173,21,47.28,1033.41,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+174,4,61.49,235.61,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+175,41,113.08,4670.2,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+176,61,89.61,5430.09,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,1
+177,28,103.5,2902.88,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,1
+178,16,24.77,388.3,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+179,3,83.2,257.1,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+180,54,38.73,2108.24,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+181,61,24.35,1474.04,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,1
+182,14,97.15,1383.62,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+183,23,103.04,2388.39,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+184,59,23.7,1368.46,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+185,70,67.34,4667.46,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+186,48,63.7,3047.6,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+187,64,56.73,3660.45,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+188,24,74.55,1771.32,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+189,55,36.66,2010.69,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+190,8,27.5,233.75,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+191,57,23.48,1295.08,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+192,58,114.88,6650.24,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+193,36,44.96,1579.9,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+194,34,90.4,3045.06,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+195,10,65.2,691.87,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+196,71,74.22,5308.75,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+197,16,118.51,1925.37,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+198,71,32.98,2380.0,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+199,10,32.53,307.0,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,1
+200,71,83.98,5930.78,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+201,39,36.47,1404.6,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,No,0
+202,33,39.63,1353.43,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+203,22,79.18,1750.02,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+204,4,28.12,157.33,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+205,4,69.8,291.92,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+206,52,49.74,2543.78,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+207,19,51.26,995.78,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+208,66,76.17,5009.13,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,1
+209,38,114.54,4388.94,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+210,41,38.98,1564.11,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+211,51,70.54,3644.21,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+212,61,48.57,2913.59,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+213,47,24.52,1107.56,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+214,58,96.44,5571.49,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+215,51,57.32,2972.0,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+216,52,70.01,3595.05,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+217,66,33.98,2285.82,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+218,66,73.23,4854.05,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+219,54,78.37,4261.66,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+220,30,92.14,2772.55,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+221,32,23.16,785.94,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,1
+222,27,61.04,1675.58,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+223,72,52.5,3796.22,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+224,44,74.63,3301.31,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+225,32,47.9,1512.65,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+226,63,51.7,3241.98,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,1
+227,70,57.97,4105.92,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+228,11,54.64,595.28,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+229,35,33.73,1192.12,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+230,7,30.02,193.17,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+231,21,60.69,1317.99,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+232,8,110.79,845.27,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+233,23,113.39,2561.6,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+234,2,49.84,109.96,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+235,18,105.11,1888.78,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+236,24,21.41,497.55,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+237,52,102.7,5341.93,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+238,32,20.68,650.12,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+239,2,46.16,78.28,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+240,65,112.31,7338.93,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,No,0
+241,29,115.74,3354.28,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
+242,61,95.74,5870.34,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+243,47,27.81,1313.49,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+244,20,36.45,764.45,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,0
+245,58,100.87,5845.8,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+246,40,92.33,3682.79,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+247,9,74.12,623.11,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+248,24,96.9,2352.18,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+249,49,64.85,3219.36,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+250,45,31.86,1482.98,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+251,39,66.3,2607.61,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+252,20,47.56,994.94,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+253,9,30.09,224.17,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+254,52,63.9,3326.78,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+255,41,77.75,3215.0,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,0
+256,36,26.1,984.45,Two year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+257,45,114.16,5154.33,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+258,49,38.39,1884.9,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+259,72,61.27,4403.09,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,1
+260,11,112.22,1269.13,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,1
+261,6,107.36,612.98,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+262,43,50.32,2204.66,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+263,27,59.66,1584.75,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+264,47,71.28,3349.89,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+265,48,51.29,2416.49,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+266,54,49.52,2643.7,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+267,44,45.73,2044.28,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+268,46,36.93,1720.81,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+269,10,114.52,1162.02,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,Yes,0
+270,2,41.87,79.34,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+271,69,75.16,5137.23,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+272,56,100.62,5675.7,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+273,68,45.24,3061.76,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+274,29,50.0,1482.81,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,0
+275,49,75.27,3643.84,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,0
+276,43,76.59,3329.17,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,Yes,1
+277,61,47.11,2916.13,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+278,41,21.57,855.09,Month-to-month,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,1
+279,31,76.67,2411.71,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+280,11,70.08,818.31,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+281,51,116.89,5944.03,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,No,1
+282,71,114.11,8094.99,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,No,0
+283,10,28.2,247.42,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+284,12,20.52,227.07,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+285,58,75.7,4391.84,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+286,42,106.37,4418.77,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+287,22,88.53,1914.61,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,Yes,1
+288,36,62.11,2234.38,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",3,No,0
+289,26,65.79,1674.09,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,1
+290,56,101.55,5722.75,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,Yes,0
+291,23,116.46,2725.45,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",7,Yes,1
+292,36,101.65,3648.69,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,0
+293,71,22.69,1633.71,Two year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",4,Yes,0
+294,53,87.3,4590.82,Month-to-month,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",2,No,0
+295,10,64.91,658.89,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,Yes,0
+296,47,90.16,4268.75,One year,No,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",1,Yes,0
+297,46,36.63,1696.25,One year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",6,No,0
+298,56,30.59,1672.9,Month-to-month,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",8,Yes,1
+299,51,66.31,3399.77,One year,DSL,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",0,No,0
+300,54,112.05,6009.29,Two year,Fiber optic,"['Electronic check', 'Credit card', 'Bank transfer', 'Mailed check']",5,No,0
